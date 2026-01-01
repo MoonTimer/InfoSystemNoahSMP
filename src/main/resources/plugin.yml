@@ -1,0 +1,13 @@
+name: InfoSystem
+version: '1.0-SNAPSHOT'
+main: me.moontimer.infoSystem.InfoSystem
+api-version: '1.21'
+commands:
+  tutorial:
+    description: Oeffnet das Tutorial-GUI
+  ranginfo:
+    description: Oeffnet das Ranginfo-GUI
+  ranginfohero:
+    description: Oeffnet das Hero-Rang-GUI
+  regeln:
+    description: Oeffnet das Regeln-GUI
